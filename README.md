@@ -11,6 +11,7 @@ QA Lead building automation-first quality for high-stakes products. 12 years in 
 
 ### Projects
 
+- [**qa-pipeline**](https://github.com/testuhard/qa-pipeline): multi-agent QA framework. Seven AI sub-agents take a code change from diff to Playwright tests and bug reports, with two human review gates and an auditable artifact at every step. Includes a worked demo run with every artifact committed.
 - [**ai-assistant-testing-demo**](https://github.com/testuhard/ai-assistant-testing-demo): API-level evals for an AI assistant. The same checks pass on a well-behaved mock and catch a hallucinating one, which proves they test something real.
 - [**postman-api-portfolio**](https://github.com/testuhard/postman-api-portfolio): Postman + Newman suite against a public API, covering auth, CRUD, negative, security, contract and chained end-to-end flows. 72 automated tests run in CI on every push.
 
